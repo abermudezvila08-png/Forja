@@ -1,0 +1,6 @@
+{
+  "name": "Forja - Centro de Mando Empresarial",
+  "description": "Un centro de mando oscuro y tecnológico para tu negocio naciente: clientes, tareas y finanzas en un solo lugar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
